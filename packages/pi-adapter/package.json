@@ -10,13 +10,13 @@
   },
   "dependencies": {
     "@piwebui/shared": "^0.1.0",
-    "tsx": "4.23.15"
+    "tsx": "4.23.16"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "1.5.0"
+    "@earendil-works/pi-coding-agent": "1.10.0"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.5.0"
+    "@earendil-works/pi-coding-agent": "1.10.0"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",

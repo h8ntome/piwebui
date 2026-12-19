@@ -11,8 +11,8 @@
   "dependencies": {
     "@piwebui/pi-adapter": "^0.1.0",
     "@piwebui/shared": "^0.1.0",
-    "fastify": "5.12.8",
-    "tsx": "4.23.15"
+    "fastify": "5.12.10",
+    "tsx": "4.23.16"
   },
   "bin": {
     "pi-web": "./bin/pi-web.mjs",
